@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0b142c"/>
+      <stop offset="55%" stop-color="#1e224b"/>
+      <stop offset="100%" stop-color="#5a3656"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="54%" r="36%">
+      <stop offset="0%" stop-color="#ffbe6b" stop-opacity="0.95"/>
+      <stop offset="50%" stop-color="#ff9c4a" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#ff9c4a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1c2448"/>
+      <stop offset="100%" stop-color="#080c16"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="15" fill="url(#sky)"/>
+  <circle cx="32" cy="34" r="22" fill="url(#glow)"/>
+  <circle cx="32" cy="34" r="10.5" fill="#ffb86b"/>
+  <path d="M0 44 L16 28 L29 40 L44 24 L64 43 L64 47 L0 47 Z" fill="#171b36" opacity="0.88"/>
+  <path d="M0 46 L11 36 L25 46 L38 33 L52 44 L64 36 L64 47 L0 47 Z" fill="#0d1326"/>
+  <rect x="0" y="46" width="64" height="18" rx="0" fill="url(#water)"/>
+  <rect x="0" y="54" width="64" height="10" rx="8" fill="#080c16" opacity="0.6"/>
+  <ellipse cx="32" cy="50.5" rx="10" ry="1.4" fill="#ff9c4a" opacity="0.72"/>
+  <ellipse cx="32" cy="54.5" rx="6.5" ry="1" fill="#ffb86b" opacity="0.45"/>
+  <rect x="0.75" y="0.75" width="62.5" height="62.5" rx="14.25" fill="none" stroke="#ff9c4a" stroke-opacity="0.38" stroke-width="1.5"/>
+</svg>
